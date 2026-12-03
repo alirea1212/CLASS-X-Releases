@@ -10,3 +10,23 @@ body{background:radial-gradient(ellipse at 10% 0%,var(--surface2),transparent 52
 @media(max-width:900px){.auth-layout{grid-template-columns:1fr;padding:16px;max-width:560px;align-content:center}.auth-art{min-height:0;border-radius:24px 24px 0 0;padding:23px;gap:8px}.art-top .brand strong{font-size:20px}.art-top .brand img{width:36px;height:36px}.art-copy{margin:10px 0 3px;gap:5px}.art-copy h2{font-size:26px}.art-copy p{font-size:12px}.art-kicker,.art-visual,.art-bottom{display:none}.auth-form.auth{border-radius:0 0 24px 24px;padding:27px;gap:16px}.auth-form .brand{display:none}.auth-form h1{font-size:24px}.auth-form form{gap:14px}}
 @media(max-width:760px){.shell{padding:0;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) 67px}.rail,.side,.pane{border-radius:0;border:0}.rail{border-top:1px solid var(--line);padding:3px 7px;gap:0}.rail .brand,.rail>.icon-btn,.rail>.avatar{display:none}.rail .nav{min-height:52px;min-width:50px;padding:5px 8px;gap:4px;font-size:10px}.rail .nav .glyph{width:22px;height:22px}.side-head{padding:20px 16px 8px;gap:13px}.eyebrow{display:none}.side-head h2{font-size:24px}.rooms{padding:4px 8px}.side-footer{display:none}.room{min-height:76px}.chat-head{min-height:64px;padding:10px 9px;gap:8px}.chat-head .avatar{width:39px;height:39px;font-size:13px}.chat-head h2{font-size:15px}.chat-head .icon-btn{width:36px;height:36px}.chat-head .mobile-back{font-size:11px;padding:5px 7px;min-height:36px}.messages{padding:15px 11px;gap:9px}.bubble{max-width:87%;font-size:13px;padding:9px 12px}.compose{padding:10px 10px max(10px,env(safe-area-inset-bottom))}.compose .primary{min-width:76px;font-size:12px;gap:5px;height:46px}.compose textarea{min-height:46px;padding:12px}.composer-hint{display:none}.content{padding:17px;gap:12px}.content>div:first-child h2{font-size:22px}.card{padding:16px}.empty-art{transform:scale(.85)}.auth-layout{padding:12px;min-height:100dvh}.auth-form.auth{margin:0;padding:23px}.auth-art{padding:19px}.auth-form .small{font-size:11px}}
 @media(prefers-reduced-motion:no-preference){.art-chat,.art-float,.empty-logo{animation:appear .45s ease-out both}@keyframes appear{from{opacity:0;translate:0 9px}to{opacity:1;translate:0 0}}.room,.icon-btn,.primary{transition:background .16s ease,color .16s ease,filter .16s ease,transform .12s ease}}
+
+@font-face{font-family:Vazirmatn;src:url("./vazirmatn_regular.ttf") format("truetype");font-display:swap}
+:root,body{font-family:Vazirmatn,Tahoma,sans-serif}
+.compose form{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:end}
+.compose .icon-btn{align-self:center}
+.profile-card{background:linear-gradient(125deg,var(--surface2),var(--panel) 70%);border-inline-start:4px solid var(--accent)}
+.profile-card .avatar{width:58px;height:58px;font-size:22px}
+.auth-form input[type=email],.auth-form input[type=password]{direction:ltr;text-align:start}
+.bubble{overflow-wrap:anywhere}
+.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.memory-grid button{background:var(--surface2);border:1px solid var(--line);font-size:22px;aspect-ratio:1}.memory-grid button:disabled{opacity:1;border-color:var(--accent)}
+.art-visual{background:radial-gradient(ellipse at center,#5ca6ed30,transparent 65%)}
+.messages{background-image:radial-gradient(var(--line) .7px,transparent .8px);background-size:14px 14px}
+.chat-head .avatar,.profile-card .avatar{box-shadow:0 0 0 3px var(--panel),0 0 0 4px var(--line)}
+.dialog{max-block-size:calc(100dvh - 40px);overflow:auto}.dialog .listrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.dialog .listrow p{flex-basis:100%}
+.auth-art{background-color:#102d52;background-image:radial-gradient(ellipse at 10% 12%,#397cc177,transparent 55%),linear-gradient(155deg,#173e68,#102947 65%,#0b213d);color:#f4f8ff}
+.auth-art .art-copy p,.auth-art .art-kicker,.auth-art .art-bottom{color:#c6daed}
+.art-chat{transform:rotate(-3deg);border:1px solid #85b4df66}.art-float{transform:rotate(4deg)}
+.content>.card:first-of-type,.profile-card{position:relative}
+@media(min-width:761px){.shell{gap:0}.side{border-inline-end:0}.chat-head,.side-head{background:var(--panel)}}
+@media(prefers-reduced-motion:no-preference){.dialog{animation:appear .16s ease-out}.bubble:focus-within{outline:2px solid var(--accent)}}
