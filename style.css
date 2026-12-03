@@ -30,3 +30,4 @@ body{background:radial-gradient(ellipse at 10% 0%,var(--surface2),transparent 52
 .content>.card:first-of-type,.profile-card{position:relative}
 @media(min-width:761px){.shell{gap:0}.side{border-inline-end:0}.chat-head,.side-head{background:var(--panel)}}
 @media(prefers-reduced-motion:no-preference){.dialog{animation:appear .16s ease-out}.bubble:focus-within{outline:2px solid var(--accent)}}
+.media-preview{display:block;width:100%;max-height:65dvh;object-fit:contain}
